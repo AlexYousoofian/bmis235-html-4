@@ -69,6 +69,7 @@ footer {
 .blk-card p { margin: 0 16px 18px 16px; }
 
 /* TABLE */
+
 .blk-table {
     border-collapse: collapse;   /* removes the double lines */
     margin: 30px auto;
